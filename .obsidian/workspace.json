@@ -13,13 +13,59 @@
             "state": {
               "type": "markdown",
               "state": {
+<<<<<<< HEAD
+                "file": "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+=======
+                "file": "Homepage.md",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+<<<<<<< HEAD
+              "title": "Werkcollege 1"
+            }
+=======
+              "title": "Homepage"
+            }
+          },
+          {
+            "id": "97214f8c4b4719dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Werkcollege 1"
+            },
+            "group": "cdb3fe03ee2577e7"
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "27e9ec97467e0ab1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a75ac57319e4f717",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
               "title": "Werkcollege 1"
-            }
+            },
+            "group": "cdb3fe03ee2577e7"
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
           }
         ]
       }
@@ -27,6 +73,7 @@
     "direction": "vertical"
   },
   "left": {
+<<<<<<< HEAD
     "id": "722a092c923b8115",
     "type": "split",
     "children": [
@@ -36,6 +83,17 @@
         "children": [
           {
             "id": "3520677e87ff2694",
+=======
+    "id": "fcc7ad27afa59d86",
+    "type": "split",
+    "children": [
+      {
+        "id": "847c73f33b17b2af",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "217de5d0e3cb34eb",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +108,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "1d70b771f7f599e2",
+=======
+            "id": "495d264339dab993",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +129,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "1b3be12f4d708c6f",
+=======
+            "id": "2b11127c04463bc1",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -86,6 +152,7 @@
     "width": 300
   },
   "right": {
+<<<<<<< HEAD
     "id": "a0c8d94221d224ba",
     "type": "split",
     "children": [
@@ -95,6 +162,17 @@
         "children": [
           {
             "id": "77b3e46ab061877d",
+=======
+    "id": "a8d2bec21c40ddbf",
+    "type": "split",
+    "children": [
+      {
+        "id": "43f03e57c387e8dd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "36d331674e12ea43",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -112,7 +190,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "668933e99fd7200b",
+=======
+            "id": "e55435aa01c3e115",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -125,7 +207,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "97ad253bfb0a68b0",
+=======
+            "id": "0653484af9bfbf34",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -140,7 +226,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "5bb3c6b1c023a2c4",
+=======
+            "id": "18f076a1e9745716",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -154,12 +244,19 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "8b4c4c4e923e3ac2",
+=======
+            "id": "46ccf402bba98bdd",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+<<<<<<< HEAD
                 "file": "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+=======
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -169,7 +266,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "c4c1fb5aa96d706d",
+=======
+            "id": "602b3ee5b4166f78",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "calendar",
@@ -179,7 +280,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "c4ffb0c9546de22e",
+=======
+            "id": "fc5f13457aeeb0d4",
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
             "type": "leaf",
             "state": {
               "type": "todo",
@@ -187,6 +292,7 @@
               "icon": "checkmark",
               "title": "Todo List"
             }
+<<<<<<< HEAD
           },
           {
             "id": "336d6135c2273c5b",
@@ -199,13 +305,16 @@
               "icon": "lucide-info",
               "title": "File properties"
             }
+=======
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -229,11 +338,25 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "97214f8c4b4719dd",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "Jaar 2/Signalen en datacommunicatie/Week 13 - Wolken.md",
     "Homepage.md",
     "Jaar 2/Signalen en datacommunicatie/Week 9 - Tansmissiemedia.md",
     "Logboek Tabel.md"
+=======
+    "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Untitled.pdf",
+    "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+    "Werkcollege_Sessie 1_en_2_Signalen_20072716.pdf",
+    "Bijlages/Pasted image 20261127141451.png",
+    "Excalidraw/Schets Vraag 3.md",
+    "Bijlages/Pasted image 20261127134426.png",
+    "Homepage.md",
+    "Jaar 2/Vision/Week 2 - Vectoren en matrices.md",
+    "Jaar 2/Vision/Week 3 - Histogrammen.md",
+    "Jaar 2/Vision/Week 4 - Puntoperaties.md",
+    "Jaar 2/Vision/Week 5 - Stelsels, inverse en determinant.md"
+>>>>>>> f0f8d6dc92550c7b35e7a60ac20a71436b00cbe3
   ]
 }
