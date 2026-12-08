@@ -13,42 +13,50 @@
             "state": {
               "type": "markdown",
               "state": {
-<<<<<<< HEAD
-                "file": "Jaar 2/Project/ Workshop 4 - Testen.md",
-=======
-<<<<<<< HEAD
-                "file": "Jaar 2/Signalen en datacommunicatie/Week 9 - Tansmissiemedia.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Week 9 - Tansmissiemedia"
-=======
                 "file": "Homepage.md",
->>>>>>> 6b86eb1bcae73a58bb95d3213febad02b4aecc46
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-<<<<<<< HEAD
-              "title": "Workshop 4 - Testen"
-=======
               "title": "Homepage"
             }
           },
           {
-            "id": "a02c4832f4e15a51",
+            "id": "97214f8c4b4719dd",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.14.5"
+                "file": "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+                "mode": "source",
+                "source": true
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.14.5"
->>>>>>> e96fb40a25f7ebfdb86e393815d6789261b752ec
->>>>>>> 6b86eb1bcae73a58bb95d3213febad02b4aecc46
-            }
+              "icon": "lucide-file",
+              "title": "Werkcollege 1"
+            },
+            "group": "cdb3fe03ee2577e7"
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "27e9ec97467e0ab1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a75ac57319e4f717",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Werkcollege 1"
+            },
+            "group": "cdb3fe03ee2577e7"
           }
         ]
       }
@@ -56,15 +64,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a32e426702a03e11",
+    "id": "fcc7ad27afa59d86",
     "type": "split",
     "children": [
       {
-        "id": "eacc370d55d7311a",
+        "id": "847c73f33b17b2af",
         "type": "tabs",
         "children": [
           {
-            "id": "e1750f6645cf2149",
+            "id": "217de5d0e3cb34eb",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -79,16 +87,12 @@
             }
           },
           {
-            "id": "46adc9db627f1e07",
+            "id": "495d264339dab993",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-<<<<<<< HEAD
-                "query": "Testplan",
-=======
-                "query": "Manchest",
->>>>>>> 6b86eb1bcae73a58bb95d3213febad02b4aecc46
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -100,7 +104,7 @@
             }
           },
           {
-            "id": "7f2bb67a061bb395",
+            "id": "2b11127c04463bc1",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -112,29 +116,26 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
-    "id": "d645ff4935792e03",
+    "id": "a8d2bec21c40ddbf",
     "type": "split",
     "children": [
       {
-        "id": "6455c1e6215bf569",
+        "id": "43f03e57c387e8dd",
         "type": "tabs",
         "children": [
           {
-            "id": "c5c18dc55086ad18",
+            "id": "36d331674e12ea43",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Jaar 2/Signalen en datacommunicatie/Week 9 - Tansmissiemedia.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -148,7 +149,7 @@
             }
           },
           {
-            "id": "9e97f4893aa3047f",
+            "id": "e55435aa01c3e115",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -161,7 +162,7 @@
             }
           },
           {
-            "id": "37a367a2c7c31af9",
+            "id": "0653484af9bfbf34",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -176,7 +177,7 @@
             }
           },
           {
-            "id": "5604c8d22557d894",
+            "id": "18f076a1e9745716",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -190,13 +191,12 @@
             }
           },
           {
-            "id": "f27e4fdad1b7fe0c",
+            "id": "46ccf402bba98bdd",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Jaar 2/Signalen en datacommunicatie/Week 9 - Tansmissiemedia.md",
-                "followCursor": true,
+                "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -205,7 +205,7 @@
             }
           },
           {
-            "id": "5c9fa0d53012df32",
+            "id": "602b3ee5b4166f78",
             "type": "leaf",
             "state": {
               "type": "calendar",
@@ -215,7 +215,7 @@
             }
           },
           {
-            "id": "4f24d1955d53f7e0",
+            "id": "fc5f13457aeeb0d4",
             "type": "leaf",
             "state": {
               "type": "todo",
@@ -223,25 +223,14 @@
               "icon": "checkmark",
               "title": "Todo List"
             }
-          },
-          {
-            "id": "39a70b98531e1d95",
-            "type": "leaf",
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "Jaar 2/Signalen en datacommunicatie/Week 9 - Tansmissiemedia.md"
-              },
-              "icon": "lucide-info",
-              "title": "File properties"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -262,30 +251,21 @@
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
       "pdf-notes:PDF.notes": false,
-      "pdf-notes:PDF.notes (New blank file)": false,
-      "card-board:CardBoard": false
+      "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "97214f8c4b4719dd",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "Jaar 2/Signalen en datacommunicatie/Week 5 - Bemonstering en Codering.md",
-    "Jaar 2/Signalen en datacommunicatie/Week 9 - Tansmissiemedia.md",
+    "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Untitled.pdf",
+    "Jaar 2/Signalen en datacommunicatie/ Werkcollege/Werkcollege 1.md",
+    "Werkcollege_Sessie 1_en_2_Signalen_20072716.pdf",
+    "Bijlages/Pasted image 20261127141451.png",
+    "Excalidraw/Schets Vraag 3.md",
+    "Bijlages/Pasted image 20261127134426.png",
     "Homepage.md",
-=======
-    "Homepage.md",
-    "Logboek Tabel.md",
-    "Templates/logboek.md",
->>>>>>> e96fb40a25f7ebfdb86e393815d6789261b752ec
-    "Jaar 2/Project/2026 Projectboek Pick & Place v1.0.pdf",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$bearing.SLDPRT",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$Body5.SLDPRT",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$Fillet2.SLDPRT",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$Thread1.SLDPRT",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$Servo.SLDASM",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$Body3.SLDPRT",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$Bal_lBearing.SLDASM",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$DB_EndEffector_V1.SLDPRT",
-    "Jaar 2/Project/Delta Robot/End_Effector/~$End_Effector.SLDASM"
+    "Jaar 2/Vision/Week 2 - Vectoren en matrices.md",
+    "Jaar 2/Vision/Week 3 - Histogrammen.md",
+    "Jaar 2/Vision/Week 4 - Puntoperaties.md",
+    "Jaar 2/Vision/Week 5 - Stelsels, inverse en determinant.md"
   ]
 }
